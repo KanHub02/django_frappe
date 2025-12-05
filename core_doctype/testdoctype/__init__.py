@@ -1,0 +1,3 @@
+"""
+Testdoctype app module.
+"""
